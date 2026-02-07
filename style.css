@@ -1,0 +1,166 @@
+:root {
+  --bg: #111111;
+  --fg: #eeeeee;
+  --muted: #888888;
+  --accent: #e6b450;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 2rem 1.25rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+h2 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+p {
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.intro {
+  margin-bottom: 3rem;
+}
+
+.tagline {
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.links {
+  margin-top: 0.75rem;
+}
+
+.about {
+  margin-bottom: 3rem;
+}
+
+.repos ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.repo {
+  margin-bottom: 1rem;
+}
+
+.repo a::before {
+  content: "> ";
+  color: var(--accent);
+}
+
+.repo p {
+  margin: 0.25rem 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Responsive tweaks */
+
+@media (min-width: 700px) {
+  main {
+    padding: 3rem 2rem;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+}
+
+/* Pinned */
+
+#pinned-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+.pinned {
+  margin-bottom: 1.25rem;
+}
+
+.pinned a::before {
+  content: "* ";
+  color: var(--accent);
+}
+
+.pinned p {
+  margin: 0.25rem 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Range selector */
+
+.ranges {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.range {
+  cursor: pointer;
+  color: var(--muted);
+  border-bottom: 1px dashed transparent;
+}
+
+.range.active {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Project list */
+
+#project-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.project {
+  margin-bottom: 1.25rem;
+}
+
+.project a::before {
+  content: "> ";
+  color: var(--accent);
+}
+
+.project p {
+  margin: 0.25rem 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
